@@ -3,4 +3,4 @@
 echo "Hello $USER"
 
 
-
+echo "Bye"
